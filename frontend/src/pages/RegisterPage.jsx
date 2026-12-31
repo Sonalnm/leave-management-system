@@ -55,7 +55,7 @@ export const RegisterPage = () => {
       if (form.employeeId.trim()) payload.employeeId = form.employeeId.trim().toUpperCase();
 
       await register(payload);
-      toast.success('Account created successfully! Welcome to LeaveFlow.');
+      toast.success('Account created successfully! Welcome to PulseLeave.');
       navigate('/dashboard', { replace: true });
     } catch (err) {
       setError(extractErrorMessage(err, 'Registration failed. Please check your details.'));

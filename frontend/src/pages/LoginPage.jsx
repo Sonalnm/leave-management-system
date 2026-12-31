@@ -49,18 +49,6 @@ export const LoginPage = () => {
     }
   };
 
-  const fillDemo = (targetRole) => {
-    setRole(targetRole);
-    setError('');
-    if (targetRole === 'admin') {
-      setEmail('admin@company.com');
-      setPassword('Admin@123');
-    } else {
-      setEmail('employee@company.com');
-      setPassword('Employee@123');
-    }
-  };
-
   return (
     <div className="min-h-screen flex bg-slate-50">
       {/* Left Brand Panel */}
@@ -79,7 +67,7 @@ export const LoginPage = () => {
             <CalendarCheck2 className="h-6 w-6 text-white" />
           </div>
           <div>
-            <p className="text-lg font-bold tracking-tight">LeaveFlow</p>
+            <p className="text-lg font-bold tracking-tight">PulseLeave</p>
             <p className="text-xs text-slate-400">Enterprise HR & Leave Portal</p>
           </div>
         </div>
@@ -113,7 +101,7 @@ export const LoginPage = () => {
         </div>
 
         <p className="relative z-10 text-xs text-slate-500">
-          © {new Date().getFullYear()} LeaveFlow HR Systems. All rights reserved.
+          © {new Date().getFullYear()} PulseLeave HR Systems. All rights reserved.
         </p>
       </div>
 
@@ -125,7 +113,7 @@ export const LoginPage = () => {
             <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-brand-600 text-white">
               <CalendarCheck2 className="h-5 w-5" />
             </div>
-            <span className="text-xl font-bold tracking-tight text-slate-900">LeaveFlow</span>
+            <span className="text-xl font-bold tracking-tight text-slate-900">PulseLeave</span>
           </div>
 
           <div className="text-center lg:text-left">
@@ -196,7 +184,7 @@ export const LoginPage = () => {
                       setEmail(e.target.value);
                       if (error) setError('');
                     }}
-                    placeholder={role === 'admin' ? 'admin@company.com' : 'employee@company.com'}
+                    placeholder="name@company.com"
                     className="input-field pl-10"
                     required
                   />
@@ -251,31 +239,6 @@ export const LoginPage = () => {
                 )}
               </button>
             </form>
-
-            {/* Quick Demo Fill */}
-            <div className="pt-4 border-t border-slate-100">
-              <p className="text-[11px] font-semibold uppercase tracking-wider text-slate-400 mb-2.5 text-center">
-                Quick Demo Credentials
-              </p>
-              <div className="grid grid-cols-2 gap-2.5">
-                <button
-                  type="button"
-                  onClick={() => fillDemo('employee')}
-                  className="rounded-lg border border-slate-200 bg-slate-50 px-3 py-2 text-left hover:border-brand-300 hover:bg-brand-50/50 transition-colors"
-                >
-                  <p className="text-xs font-semibold text-slate-800">Employee Demo</p>
-                  <p className="text-[11px] text-slate-500 truncate">employee@company.com</p>
-                </button>
-                <button
-                  type="button"
-                  onClick={() => fillDemo('admin')}
-                  className="rounded-lg border border-slate-200 bg-slate-50 px-3 py-2 text-left hover:border-brand-300 hover:bg-brand-50/50 transition-colors"
-                >
-                  <p className="text-xs font-semibold text-slate-800">Admin Demo</p>
-                  <p className="text-[11px] text-slate-500 truncate">admin@company.com</p>
-                </button>
-              </div>
-            </div>
           </div>
 
           <p className="text-center text-sm text-slate-500">

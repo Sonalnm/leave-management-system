@@ -57,7 +57,7 @@ export const DashboardLayout = () => {
 
   const navItems = isAdmin ? ADMIN_NAV : EMPLOYEE_NAV;
   const headerMeta = PAGE_TITLES[location.pathname] || {
-    title: 'LeaveFlow',
+    title: 'PulseLeave',
     subtitle: 'Enterprise Leave Management System',
   };
 
@@ -77,7 +77,7 @@ export const DashboardLayout = () => {
             <CalendarCheck2 className="h-5 w-5" />
           </div>
           <div>
-            <p className="text-sm font-bold tracking-tight text-white">LeaveFlow</p>
+            <p className="text-sm font-bold tracking-tight text-white">PulseLeave</p>
             <p className="text-[11px] font-medium text-slate-400">
               {isAdmin ? 'Admin Console' : 'Employee Portal'}
             </p>
@@ -214,7 +214,7 @@ export const DashboardLayout = () => {
         onClose={() => setLogoutOpen(false)}
         onConfirm={handleLogoutConfirm}
         title="Sign Out"
-        message="Are you sure you want to log out of your LeaveFlow account?"
+        message="Are you sure you want to log out of your PulseLeave account?"
         confirmLabel="Yes, Logout"
         variant="danger"
       />

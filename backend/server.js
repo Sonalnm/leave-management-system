@@ -72,7 +72,7 @@ const authLimiter = rateLimit({
 app.get('/', (_, res) => {
   res.json({
     success: true,
-    name: 'LeaveFlow — Leave Management System API',
+    name: 'PulseLeave — Leave Management System API',
     version: '1.0.0',
     status: 'running',
     health: '/api/health',

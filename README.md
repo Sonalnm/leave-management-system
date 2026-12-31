@@ -1,4 +1,4 @@
-# LeaveFlow — Leave Management System
+# PulseLeave — Leave Management System
 
 A full-stack, corporate-grade **Leave Management System** built with the MERN stack (MongoDB, Express.js, React.js, Node.js). Designed for real-world HR operations with role-based access control, atomic leave balance management, overlap detection, analytics dashboards, supporting document uploads, and CSV reporting.
 
@@ -6,7 +6,7 @@ A full-stack, corporate-grade **Leave Management System** built with the MERN st
 
 ## 1. Project Overview
 
-**LeaveFlow** replaces error-prone spreadsheets and email threads with a centralized, database-backed web platform where:
+**PulseLeave** replaces error-prone spreadsheets and email threads with a centralized, database-backed web platform where:
 - **Employees** can inspect annual leave quotas, apply for leave with automatic day calculation and document attachments, track request statuses, view history, and cancel pending requests.
 - **HR Administrators** can monitor organization-wide leave metrics, review and approve/reject requests with remarks, manage employee accounts and configurable leave allocations, authorize approved leave cancellations (with automatic balance restoration), and export annual balance reports.
 
@@ -299,7 +299,7 @@ npm run build
 
 ## 13. Demo Login Credentials
 
-Seeded by `backend/utils/seed.js` (also available via one-click fill buttons on the Login screen):
+Seeded by `backend/utils/seed.js`:
 
 | Role | Email | Password |
 |---|---|---|

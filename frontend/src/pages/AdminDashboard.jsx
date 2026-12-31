@@ -214,10 +214,10 @@ export const AdminDashboard = () => {
               <p className="text-xs text-slate-500 mt-0.5">Latest employee submissions</p>
             </div>
             <Link
-              to="/admin/leaves"
+              to="/admin/leaves?status=Pending"
               className="text-xs font-semibold text-brand-600 hover:text-brand-700 inline-flex items-center gap-1"
             >
-              Manage All
+              Review Pending
               <ArrowRight className="h-3.5 w-3.5" />
             </Link>
           </div>

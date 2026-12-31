@@ -1,5 +1,5 @@
 # Business Requirements Document (BRD)
-## LeaveFlow — Full Stack Leave Management System
+## PulseLeave — Full Stack Leave Management System
 
 **Document Version:** 1.0  
 **Last Updated:** December 2026  
@@ -9,11 +9,11 @@
 
 ## 1. Introduction
 
-This Business Requirements Document (BRD) defines the functional, non-functional, technical, security, and deployment requirements for **LeaveFlow**, a full-stack web-based **Leave Management System** designed to modernize employee leave tracking, approval workflows, and HR analytics.
+This Business Requirements Document (BRD) defines the functional, non-functional, technical, security, and deployment requirements for **PulseLeave**, a full-stack web-based **Leave Management System** designed to modernize employee leave tracking, approval workflows, and HR analytics.
 
 ## 2. Project Purpose
 
-The purpose of LeaveFlow is to replace manual, spreadsheet-driven leave tracking with a secure, automated, and auditable web application built on modern cloud-ready technologies (React.js, Node.js, Express.js, and MongoDB).
+The purpose of PulseLeave is to replace manual, spreadsheet-driven leave tracking with a secure, automated, and auditable web application built on modern cloud-ready technologies (React.js, Node.js, Express.js, and MongoDB).
 
 ## 3. Problem Statement
 
